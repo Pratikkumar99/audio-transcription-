@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #0e0e0e;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  width: 400px;
+  height: 400px;
+}
+
+button {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+#transcription {
+  margin-top: 20px;
+  width: 400px;
+  background: #111;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+#transcription h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+
+#history {
+  font-size: 14px;
+  white-space: pre-wrap;
+  max-height: 120px;
+  overflow-y: auto;
+  margin: 0 0 8px 0;
+}
+
+#current {
+  padding: 8px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.02);
+  min-height: 36px;
+}
+
+.partial {
+  color: #9aa2a6;
+  font-style: italic;
+}
+
+.final {
+  color: #e6edf3;
+  font-weight: 700;
+}
+
+.transcript-line {
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.transcript-line .ts {
+  color: #9aa2a6;
+  font-size: 12px;
+}
+
+.transcript-line .msg {
+  color: #e6edf3;
+  font-size: 14px;
+}
+
+.transcript-line .count {
+  color: #f6c85f;
+  font-weight: 600;
+  margin-left: 6px;
+}

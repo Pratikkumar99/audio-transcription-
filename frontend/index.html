@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Circular Audio Visualizer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Circular Audio Equalizer</h2>
+    <div>
+      <button id="startBtn">Start Mic</button>
+      <button id="closeBtn">Close Mic</button>
+    </div>
+    <canvas id="canvas"></canvas>
+
+    <div id="transcription">
+      <h3>Live Transcription</h3>
+      <div id="history" aria-live="polite"></div>
+      <div id="current" class="partial">Waiting for transcription...</div>
+    </div>
+
+    <script src="visualizer.js"></script>
+  </body>
+</html>
